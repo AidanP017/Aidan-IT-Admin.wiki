@@ -21,4 +21,4 @@ In Server Manager, complete the following to add Active Directory Domain Service
 
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
-2. 
+2. https://www.techtarget.com/searchdatacenter/tip/Top-4-advantages-of-a-command-line-interface
