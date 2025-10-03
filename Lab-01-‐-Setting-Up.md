@@ -46,7 +46,25 @@ Proof of successful installation will also show the forest in **Active Directory
 
 <img width="662" height="264" alt="image" src="https://github.com/user-attachments/assets/723dbc63-a12e-4006-a7d3-c639a460b1b2" />
 
+# Adding a Domain Administrator
+To add a domain administrator, navigate to **Active Directory Users and Computers** in Server Manager.
 
+* Go to **Active Directory Users and Computers > "name_of_domain" > Users**
+* Right-click on **Users** and go to **New > User**
+* Give a password to the new user
+
+<img width="499" height="432" alt="image" src="https://github.com/user-attachments/assets/2b4bfaa8-6f60-4e27-a813-11e81949bfc5" />
+
+# Adding the User to a Group
+To add the user to a group, make sure to reside in the same location as the previous task.
+
+* Right-click on the user and select **Properties**
+* Go to **Member Of**
+* Click **Add...**
+* In the objects box, enter the name of the group to add to the user
+* Click **Check Names**
+* Once it verifies, click **OK**
+* Click **Apply**, then **OK**
 
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
