@@ -66,6 +66,9 @@ To add the user to a group, make sure to reside in the same location as the prev
 * Once it verifies, click **OK**
 * Click **Apply**, then **OK**
 
+# Setting Up Windows 10 Pro
+
+
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
 2. https://www.techtarget.com/searchdatacenter/tip/Top-4-advantages-of-a-command-line-interface
