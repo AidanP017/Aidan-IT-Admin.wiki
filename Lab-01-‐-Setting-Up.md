@@ -38,6 +38,16 @@ To promote the server to a domain controller, click the flag with the yellow tri
 * Keep going until prompted to install
 * Install and the server will automatically reboot.
 
+Upon re-login, the netBIOS name should be visible before the username.
+
+<img width="405" height="407" alt="image" src="https://github.com/user-attachments/assets/5939e7ab-0581-4b17-8067-44d75f6a1663" />
+
+Proof of successful installation will also show the forest in **Active Directory Users and Computers** in Server Manager.
+
+<img width="662" height="264" alt="image" src="https://github.com/user-attachments/assets/723dbc63-a12e-4006-a7d3-c639a460b1b2" />
+
+
+
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
 2. https://www.techtarget.com/searchdatacenter/tip/Top-4-advantages-of-a-command-line-interface
