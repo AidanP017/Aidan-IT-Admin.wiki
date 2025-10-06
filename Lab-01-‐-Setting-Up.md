@@ -74,7 +74,7 @@ Login to the Rocky Linux VM and first add a new user: ```sudo adduser "name_of_n
 
 Give the new user a password: ```sudo passwd "name_of_new_user"```
 
-Finally, give the user sudo privileges: ```sudo usermod -aG wheel "name_of_new_user"
+Finally, give the user sudo privileges: ```sudo usermod -aG wheel "name_of_new_user"```
 
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
