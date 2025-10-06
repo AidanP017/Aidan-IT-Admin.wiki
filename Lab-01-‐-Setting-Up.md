@@ -76,6 +76,8 @@ Give the new user a password: ```sudo passwd "name_of_new_user"```
 
 Finally, give the user sudo privileges: ```sudo usermod -aG wheel "name_of_new_user"```
 
+
+
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
 2. https://www.techtarget.com/searchdatacenter/tip/Top-4-advantages-of-a-command-line-interface
