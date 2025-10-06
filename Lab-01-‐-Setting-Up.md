@@ -67,7 +67,14 @@ To add the user to a group, make sure to reside in the same location as the prev
 * Click **Apply**, then **OK**
 
 # Setting Up Windows 10 Pro
+TBA
 
+# Setting Up Rocky Linux
+Login to the Rocky Linux VM and first add a new user: ```sudo adduser "name_of_new_user"```
+
+Give the new user a password: ```sudo passwd "name_of_new_user"```
+
+Finally, give the user sudo privileges: ```sudo usermod -aG wheel "name_of_new_user"
 
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
