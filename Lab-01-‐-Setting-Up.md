@@ -171,7 +171,9 @@ Refresh the **Active Directory Users and Computers** tab on your Windows Server 
 
 # Troubleshooting
 
-sudo usermod -l <new_username> <old_username>
+A minor issue that I encountered was incorrectly naming my new user for the purposes of this lab. To change the username of an existing user, I entered ```sudo usermod -l <new_username> <old_username>```.
+
+A major issue that I encountered was being able to ping the domain from my Windows 10 and Rocky Linux workstations but not actually connect to it. The primary cause of my issue, which I suspected, was DNS. I resolved my issue by verifying the IP address of the domain controller in Server Manager according to the Data column of the Host (A) record for the Windows Server. When I configured the DNS server on both workstations to this IP, the issue was finally resolved.
 
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
