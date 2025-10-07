@@ -104,7 +104,7 @@ After editing the DNS server information, I renamed the computer and joined the 
 
 * Open the System settings
 * Go to the **About** tab
-* Click **Advanced system settings
+* Click **Advanced system settings**
 * Go to the **Computer Name** tab
 * Click **Change...**
 * Enter the new computer name
