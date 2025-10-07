@@ -1,1 +1,1 @@
-Welcome to the Aidan-IT_Admin wiki!
+Welcome to the Aidan-IT-Admin wiki!
