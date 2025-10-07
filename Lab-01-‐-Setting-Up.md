@@ -80,7 +80,11 @@ Give the new user a password: ```sudo passwd "name_of_new_user"```
 
 Finally, give the user sudo privileges: ```sudo usermod -aG wheel "name_of_new_user"```
 
+sudo usermod -l <new_username> <old_username>
 
+sudo hostnamectl set-hostname new-hostname
+
+<img width="544" height="250" alt="image" src="https://github.com/user-attachments/assets/35acf931-f667-4382-893e-77b72ed18273" />
 
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
