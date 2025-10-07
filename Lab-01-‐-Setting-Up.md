@@ -1,7 +1,8 @@
 # Purpose
-TBA
+For this lab, I set up my environments for my Windows Server, Windows 10, and Rocky Linux workstations. In addition, I created a domain controller on my Windows Server and connected the Windows 10 and Rocky Linux VMs to it and verified connectivity.
 
-# Changing The Server Name
+# Windows Server
+## Changing The Server Name
 In Server Manager, complete the following to change the server name:
 
 * Click on **Local Server** on the left-hand side
@@ -10,7 +11,7 @@ In Server Manager, complete the following to change the server name:
 * * Click **OK**
 * Restart the computer for the changes to take effect
 
-# Adding Active Directory Domain Services
+## Adding Active Directory Domain Services
 In Server Manager, complete the following to add Active Directory Domain Services to the system:
 
 * Click on **Manage > Add Roles and Features** in the top-right corner
@@ -19,7 +20,7 @@ In Server Manager, complete the following to add Active Directory Domain Service
 * Click **Next >** until you reach the tab to confirm the installation
 * Run the installation
 
-# Installing Virito Drivers
+## Installing Virito Drivers
 In order to complete the subsequent tasks, you will need to install Virito drivers on the VM.
 
 * Navigate to the D drive in File Explorer
@@ -28,7 +29,7 @@ In order to complete the subsequent tasks, you will need to install Virito drive
 * Launch **virtio win guest tool**
 * * Complete the installation wizard
 
-# Promoting the Server to a Domain Controller
+## Promoting the Server to a Domain Controller
 To promote the server to a domain controller, click the flag with the yellow triangle up top, select to promote the server, and proceed through the steps.
 
 * Add a new forest
@@ -46,7 +47,7 @@ Proof of successful installation will also show the forest in **Active Directory
 
 <img width="662" height="264" alt="image" src="https://github.com/user-attachments/assets/723dbc63-a12e-4006-a7d3-c639a460b1b2" />
 
-# Adding a Domain Administrator
+## Adding a Domain Administrator
 To add a domain administrator, navigate to **Active Directory Users and Computers** in Server Manager.
 
 * Go to **Active Directory Users and Computers > "name_of_domain" > Users**
@@ -55,7 +56,7 @@ To add a domain administrator, navigate to **Active Directory Users and Computer
 
 <img width="499" height="432" alt="image" src="https://github.com/user-attachments/assets/2b4bfaa8-6f60-4e27-a813-11e81949bfc5" />
 
-# Adding the User to a Group
+## Adding the User to a Group
 To add the user to a group, make sure to reside in the same location as the previous task.
 
 * Right-click on the user and select **Properties**
@@ -66,14 +67,15 @@ To add the user to a group, make sure to reside in the same location as the prev
 * Once it verifies, click **OK**
 * Click **Apply**, then **OK**
 
-# Setting Up Windows 10 Pro
+# Windows 10
+## Setting Up Windows 10 Pro
 TBA
 
 <img width="404" height="557" alt="image" src="https://github.com/user-attachments/assets/8a0f8ad8-8049-4479-9df2-ae57cb4dd368" />
 
 
-
-# Setting Up Rocky Linux
+# Rocky Linux
+## Setting Up Rocky Linux
 Login to the Rocky Linux VM and first add a new user: ```sudo adduser "name_of_new_user"```
 
 Give the new user a password: ```sudo passwd "name_of_new_user"```
