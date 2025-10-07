@@ -157,8 +157,14 @@ Similar to the Windows 10 VM, you will need to change the DNS server on Rocky Li
 * Activate the connection if necessary
 * Select **Quit**
 
-## 
+## Joining the Domain
+To join the workstation to the domain:
 
+* Enter the command ```realm discover name_of_your_domain``` to ensure you can find the domain
+* Enter the command ```realm join -U name_of_domain_user name_of_your_domain``` to join the domain
+* * Enter the password of the domain user when prompted
+
+Refresh the **Active Directory Users and Computers** tab on your Windows Server to verify that the Rocky Linux VM has joined the domain.
 
 <img width="544" height="250" alt="image" src="https://github.com/user-attachments/assets/35acf931-f667-4382-893e-77b72ed18273" />
 
