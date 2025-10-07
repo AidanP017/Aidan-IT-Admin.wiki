@@ -69,6 +69,10 @@ To add the user to a group, make sure to reside in the same location as the prev
 # Setting Up Windows 10 Pro
 TBA
 
+<img width="404" height="557" alt="image" src="https://github.com/user-attachments/assets/8a0f8ad8-8049-4479-9df2-ae57cb4dd368" />
+
+
+
 # Setting Up Rocky Linux
 Login to the Rocky Linux VM and first add a new user: ```sudo adduser "name_of_new_user"```
 
