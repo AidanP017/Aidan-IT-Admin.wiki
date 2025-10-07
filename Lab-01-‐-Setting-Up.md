@@ -153,9 +153,10 @@ Similar to the Windows 10 VM, you will need to change the DNS server on Rocky Li
 * Enter the IP of the domain controller in the **DNS servers** box
 * Go down to **OK** and select it
 * Select **Back**
-* _Note:_ **nmtui** serves as another good place to edit the system hostname.
 * Activate the connection if necessary
 * Select **Quit**
+
+> _Note:_ **nmtui** serves as another good way to edit the system hostname.
 
 ## Joining the Domain
 To join the workstation to the domain:
