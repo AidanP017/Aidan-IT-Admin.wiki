@@ -26,7 +26,7 @@ In order to complete the subsequent tasks, you will need to install Virito drive
 * Navigate to the D drive in File Explorer
 * Launch **virtio-win-gt-x64**
 * * Complete the installation wizard
-* Launch **virtio win guest tool**
+* Launch **virtio-win-guest-tools**
 * * Complete the installation wizard
 
 ## Promoting the Server to a Domain Controller
@@ -68,11 +68,59 @@ To add the user to a group, make sure to reside in the same location as the prev
 * Click **Apply**, then **OK**
 
 # Windows 10
-## Setting Up Windows 10 Pro
-TBA
+## Installing Virito Drivers
+For peace of mind, I also installed Virito drivers on this VM.
+
+* Navigate to the D drive in File Explorer
+* Launch **virtio-win-gt-x64**
+* * Complete the installation wizard
+* Launch **virtio-win-guest-tools**
+* * Complete the installation wizard if necessary
+
+## Configuring the DNS Server
+Next, I configured the DNS server to point to the IP of the domain controller on my Windows Server VM.
+
+The DNS server for the domain controller on the Windows Server can be found by:
+
+* Opening **Server Manager**
+* Navigating to **Tools > DNS**
+* Navigating to **DNS > "name_of_your_domain" > Forward Lookup Zones > "name_of_your_domain"**
+* Reading the **Data** column of the **Host (A)** record
+
+Now on the Windows 10 VM:
+
+* Open **Control Panel**
+* Click **Network and Internet**
+* Click **Network and Sharing Center**
+* Click **Change adapter settings**
+* Right-click the network connection (most likely Ethernet) and click **Properties**
+* Highlight **Internet Protocol Version 4 (TCP/IPv4) from the list of items and select **Properties**
+* Select to **Use the following DNS server addresses** and type in the IP of the domain controller
+* Click **OK**
+* Click **Close**
+
+## Renaming the Computer and Joining the Domain
+After editing the DNS server information, I renamed the computer and joined the domain using the same process:
+
+* Open the System settings
+* Go to the **About** tab
+* Click **Advanced system settings
+* Go to the **Computer Name** tab
+* Click **Change...**
+* Enter the new computer name
+* Select **Domain** under **Member of**
+* Type the name of the domain on the Windows Server
+* Click **OK**
+
+If done successfully, you will be prompted to enter your credentials for the domain user on your Windows Server. You should then receive a message that welcomes you to the domain.
 
 <img width="404" height="557" alt="image" src="https://github.com/user-attachments/assets/8a0f8ad8-8049-4479-9df2-ae57cb4dd368" />
 
+On the Windows Server, you can verify connectivity by:
+
+* Opening **Server Manager**
+* Navigating to **Tools > Active Directory Users and Computers**
+* Navigating to **Active Directory Users and Computers [name_of_your_domain] > "name_of_your_domain" > Computers**
 
 # Rocky Linux
 ## Setting Up Rocky Linux
@@ -87,6 +135,8 @@ sudo usermod -l <new_username> <old_username>
 sudo hostnamectl set-hostname new-hostname
 
 <img width="544" height="250" alt="image" src="https://github.com/user-attachments/assets/35acf931-f667-4382-893e-77b72ed18273" />
+
+# Troubleshooting
 
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
