@@ -1,6 +1,6 @@
 # Purpose
 For this lab, I set up my environments for my Windows Server, Windows 10, and Rocky Linux workstations. In addition, I created a domain controller on my Windows Server and connected the Windows 10 and Rocky Linux VMs to it and verified connectivity.
-
+***
 # Windows Server
 ## Changing The Server Name
 In Server Manager, complete the following to change the server name:
@@ -66,7 +66,7 @@ To add the user to a group, make sure to reside in the same location as the prev
 * Click **Check Names**
 * Once it verifies, click **OK**
 * Click **Apply**, then **OK**
-
+***
 # Windows 10
 ## Installing Virito Drivers
 For peace of mind, I also installed Virito drivers on this VM.
@@ -121,22 +121,50 @@ On the Windows Server, you can verify connectivity by:
 * Opening **Server Manager**
 * Navigating to **Tools > Active Directory Users and Computers**
 * Navigating to **Active Directory Users and Computers [name_of_your_domain] > "name_of_your_domain" > Computers**
-
+***
 # Rocky Linux
-## Setting Up Rocky Linux
+## Adding a New Administrative User
 Login to the Rocky Linux VM and first add a new user: ```sudo adduser "name_of_new_user"```
 
 Give the new user a password: ```sudo passwd "name_of_new_user"```
 
 Finally, give the user sudo privileges: ```sudo usermod -aG wheel "name_of_new_user"```
 
+## Changing the Hostname
+To change the hostname is a simple process. Just enter the command ```sudo hostnamectl set-hostname new-hostname```.
+
+Upon re-login, you should see the new hostname configured.
+
 sudo usermod -l <new_username> <old_username>
 
-sudo hostnamectl set-hostname new-hostname
+## Installing Realmd
+Realmd and its prerequisites were installed to allow the VM to join an Active Directory domain.
+
+```sudo dnf install realmd oddjob oddjob-mkhomedir sssd adcli krb5-workstation``` (Enter Y or y for any prompts about the installation)
+
+## Editing the DNS Server
+Similar to the Windows 10 VM, you will need to change the DNS server on Rocky Linux to point to the IP of the domain controller on the Windows Server.
+
+* Type in ```nmtui```
+* * Use the keyboard for the following steps
+* Select **Edit a connection**
+* Select the Ethernet adapter that appears (likely will display as something comparable to **ens##**)
+* Keep the IPv4 configuration set to **Automatic** and select **Show** to the right of it
+* Enter the IP of the domain controller in the **DNS servers** box
+* Go down to **OK** and select it
+* Select **Back**
+* _Note:_ **nmtui** serves as another good place to edit the system hostname.
+* Activate the connection if necessary
+* Select **Quit**
+
+## 
+
 
 <img width="544" height="250" alt="image" src="https://github.com/user-attachments/assets/35acf931-f667-4382-893e-77b72ed18273" />
 
 # Troubleshooting
+
+sudo usermod -l <new_username> <old_username>
 
 # Helpful Resources
 1. https://www.theknowledgeacademy.com/blog/windows-server-standard-vs-datacenter/
