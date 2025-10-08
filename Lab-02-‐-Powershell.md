@@ -1,0 +1,19 @@
+# Purpose
+In this lab, I invoked Powershell on my Windows Server to create aliases, profiles, and functions for common processes.
+***
+# Creating an Alias
+An alias allows the user to create an alternative way to run a command that would not normally be referred to as the original or an existing command. For example, the ```whoami``` command will return the identity of the user, but you could create an alias with the name **identity** and the value **whoami** which would reference the actual command.
+
+By running the name of the alias in the terminal, you could get the same results as running the regular ```whoami``` command.
+
+<img width="983" height="203" alt="image" src="https://github.com/user-attachments/assets/30fceb0f-932c-4dbd-86b9-58e446ff6cf5" />
+
+# Creating a Powershell Profile
+TBA
+
+<img width="967" height="634" alt="image" src="https://github.com/user-attachments/assets/2f0125cc-a88c-4a5b-9583-4b4c7448b0c6" />
+
+# Creating a Function in Powershell
+TBA
+
+<img width="965" height="569" alt="image" src="https://github.com/user-attachments/assets/ac4df330-0232-464c-bb6c-bdc3ceb04d45" />
