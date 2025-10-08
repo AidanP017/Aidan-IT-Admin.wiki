@@ -7,7 +7,7 @@ An alias allows the user to create an alternative way to run a command that woul
 By running the name of the alias in the terminal, you could get the same results as running the regular ```whoami``` command. This process can be very useful for users who are more familiar with the terminology of Linux commands but can not run them by name on Windows.
 
 <img width="983" height="203" alt="image" src="https://github.com/user-attachments/assets/30fceb0f-932c-4dbd-86b9-58e446ff6cf5" />
-***
+
 # Creating a PowerShell Profile
 The location of your profile can be found by typing ```$profile```.
 
@@ -18,7 +18,7 @@ You will also need to check your execution policy using ```Get-ExecutionPolicy``
 Using the ```alias``` command below, you can check that modifications to your profile have been processed.
 
 <img width="967" height="634" alt="image" src="https://github.com/user-attachments/assets/2f0125cc-a88c-4a5b-9583-4b4c7448b0c6" />
-***
+
 # Creating a Function in PowerShell
 Creating a function in PowerShell is helpful for streamlining processes and accomplishing a number of tasks. The function below is one that I created: a function named **Current_Date_And_Time** that returns the current date and time according to the ```Get-Date``` command.
 
