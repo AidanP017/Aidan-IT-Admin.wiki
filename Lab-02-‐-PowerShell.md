@@ -23,3 +23,6 @@ Using the ```alias``` command below, you can check that modifications to your pr
 Creating a function in PowerShell is helpful for streamlining processes and accomplishing a number of tasks. The function below is one that I created: a function named **Current_Date_And_Time** that returns the current date and time according to the ```Get-Date``` command.
 
 <img width="965" height="569" alt="image" src="https://github.com/user-attachments/assets/ac4df330-0232-464c-bb6c-bdc3ceb04d45" />
+
+# Helpful Resources
+1. https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-date?view=powershell-7.5
