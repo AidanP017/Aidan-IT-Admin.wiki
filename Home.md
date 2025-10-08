@@ -6,6 +6,26 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 
 The central topics of my internship experience included:
 
-* Setting up and configuring Windows servers and workstations.
+* Setting up and configuring Windows servers
+* * Active Directory Domain Services
+* * Domain controllers
+* * Domain administration
+* * PowerShell aliases, functions, and profiles
+* Setting up and configuring Windows workstations
+* * DNS configuration
+* * Hostname changes
+* * Domain joining
 * Setting up and configuring Rocky Linux workstations.
-* 
+* * Administrative users
+* * Hostname changes
+* * Package installations
+* * DNS configuration
+* * Domain joining
+* Ticketing
+* Physical hardware troubleshooting
+* * Laptops
+* * Desktops
+* Strengthening DNS
+* Verifying Domain Users
+* Topics of Interest
+* More to add...
