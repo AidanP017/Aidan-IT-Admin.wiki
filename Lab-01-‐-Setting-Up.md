@@ -94,7 +94,7 @@ Now on the Windows 10 VM:
 * Click **Network and Sharing Center**
 * Click **Change adapter settings**
 * Right-click the network connection (most likely Ethernet) and click **Properties**
-* Highlight **Internet Protocol Version 4 (TCP/IPv4) from the list of items and select **Properties**
+* Highlight **Internet Protocol Version 4 (TCP/IPv4)** from the list of items and select **Properties**
 * Select to **Use the following DNS server addresses** and type in the IP of the domain controller
 * Click **OK**
 * Click **Close**
