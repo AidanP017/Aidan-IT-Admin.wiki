@@ -135,8 +135,6 @@ To change the hostname is a simple process. Just enter the command ```sudo hostn
 
 Upon re-login, you should see the new hostname configured.
 
-sudo usermod -l <new_username> <old_username>
-
 ## Installing Realmd
 Realmd and its prerequisites were installed to allow the VM to join an Active Directory domain.
 
