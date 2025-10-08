@@ -9,7 +9,13 @@ By running the name of the alias in the terminal, you could get the same results
 <img width="983" height="203" alt="image" src="https://github.com/user-attachments/assets/30fceb0f-932c-4dbd-86b9-58e446ff6cf5" />
 
 # Creating a Powershell Profile
-TBA
+The location of your profile can be found by typing ```$profile```.
+
+In the creation of a new profile, you will need to first run ```test-path $profile``` to verify if a profile already exists. If the command returns **False**, then a new profile can be created by running ```New-Item -Path $profile -Type File -Force```.
+
+You will also need to check your execution policy using ```Get-ExecutionPolicy``` to properly run scripts that are created locally and downloaded with a signature by a trusted publisher. The command ```Set-ExecutionPolicy RemoteSigned``` will lift the "Restricted" status of the policy.
+
+Using the ```alias``` command below, you can check that modifications to your profile have been processed.
 
 <img width="967" height="634" alt="image" src="https://github.com/user-attachments/assets/2f0125cc-a88c-4a5b-9583-4b4c7448b0c6" />
 
