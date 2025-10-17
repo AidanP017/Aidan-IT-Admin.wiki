@@ -17,7 +17,7 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 
 [Lab #3: Certificate Authority](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%233:-Certificate-Authority) _[Unfinished]_
 
-[Lab #4: DNS]() _[Not Started]_
+[Lab #4: DNS](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%234:-DNS) _[Not Started]_
 ***
 ### Topics of Interest
 [Troubleshooting](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Troubleshooting)
