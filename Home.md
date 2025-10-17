@@ -2,30 +2,30 @@
 ## Main Account Page: https://github.com/AidanP017
 ***
 ## Wiki Description
-This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain College (ITS-192/292). This internship gave me the opportunity to explore real-world applications of IT administration, particularly the creation of virtual machines, management of domains, and networking exercises. This internship also provided the opportunity to shadow the IT Analyst team at the Leahy Center as well as gain real-life experience dealing with ticketing and various internal problems. This internship was a beneficial avenue for exploring topics of interest, troubleshooting physical and digital components, and performing a plethora of processes with real-world implications.
+This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain College. This internship gave me the opportunity to explore real-world applications of IT administration, particularly the creation of virtual machines, management of domains, and networking exercises. This internship also provided the opportunity to shadow the IT Analyst team at the Leahy Center as well as gain real-life experience dealing with ticketing and various internal problems. This internship was a beneficial avenue for exploring topics of interest, troubleshooting physical and digital components, and performing a plethora of processes with real-world implications.
+***
+## Wiki Index
+### Phase 1: Technical Introduction
 
-The central topics of my internship experience included:
+[Lab #1: Setting Up](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%231:-Setting-Up)
+***
+### Phase 2: Leahy Center Infrastructure & Labs
 
-* Setting up and configuring Windows servers
-* * Active Directory Domain Services
-* * Domain controllers
-* * Domain administration
-* * PowerShell aliases, functions, and profiles
-* Setting up and configuring Windows workstations
-* * DNS configuration
-* * Hostname changes
-* * Domain joining
-* Setting up and configuring Rocky Linux workstations.
-* * Administrative users
-* * Hostname changes
-* * Package installations
-* * DNS configuration
-* * Domain joining
-* Ticketing
-* Physical hardware troubleshooting
-* * Laptops
-* * Desktops
-* Strengthening DNS
-* Verifying Domain Users
-* Topics of Interest
-* More to add...
+[NinjaOne RRM](https://github.com/AidanP017/Aidan-IT-Admin/wiki/NinjaOne-RRM)
+
+[Lab #2: PowerShell](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%232:-PowerShell)
+
+[Lab #3: Certificate Authority](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%233:-Certificate-Authority) _[Unfinished]_
+
+[Lab #4: DNS]() _[Not Started]_
+***
+### Topics of Interest
+[Troubleshooting](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Troubleshooting)
+
+[Answering Tickets](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Answering-Tickets)
+***
+### Phase 3: Shadowing
+_TBA_
+***
+### Phase 4: Reflection
+_TBA_
