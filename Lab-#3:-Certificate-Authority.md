@@ -14,3 +14,23 @@ In a browser, navigate to **https://your_ip/certsrv** to see the Welcome page fo
 
 <img width="1590" height="484" alt="image" src="https://github.com/user-attachments/assets/5bc323e4-5b4c-434c-b961-8d4220dd2bb6" />
 
+***
+# Installing and Configuring Apache on Rocky Linux
+If not installed, install Apache on the Rocky Linux VM: ```sudo dnf install httpd -y```
+
+<img width="1573" height="611" alt="image" src="https://github.com/user-attachments/assets/a36a1d2b-a412-4d4e-aa46-31a2655c8289" />
+
+Ports 80 and 443 will also need to be opened since they are blocked by default.
+
+```
+sudo firewall-cmd --add-port 80/tcp
+sudo firewall-cmd --add-port 443/tcp
+```
+
+Lastly, install **mod_ssl** since Apache is being used: ```sudo dnf install mod_ssl -y```
+
+In a browser, navigate to your Rocky Linux IP to verify that you can access the Apache server test page.
+
+<img width="1559" height="878" alt="image" src="https://github.com/user-attachments/assets/450aac25-0d7f-4fc7-b666-076008d86950" />
+
+***
