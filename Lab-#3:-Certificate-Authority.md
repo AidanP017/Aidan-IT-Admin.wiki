@@ -44,3 +44,11 @@ sudo openssl req -new -newkey rsa:2048 -nodes -keyout key.key -out certificate_r
 ```
 
 <img width="1567" height="695" alt="image" src="https://github.com/user-attachments/assets/155fe7e8-8035-4c8c-97f4-4e88b35c539f" />
+
+***
+# Requesting a Certificate on Windows
+On Windows, request a certificate from the webpage and submit an advanced certificate request. Copy and paste the contents of your .csr file into the box and specify **Web Server** as the certificate template. Submit the request and download the certificate as **Base 64 encoded**.
+
+<img width="792" height="444" alt="image" src="https://github.com/user-attachments/assets/5709f53d-daac-42c6-a46c-963c2c4b9c2b" />
+
+<img width="2508" height="1060" alt="image" src="https://github.com/user-attachments/assets/65fea8c2-a564-4208-a993-909f1d9bfcc0" />
