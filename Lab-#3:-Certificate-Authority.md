@@ -34,3 +34,13 @@ In a browser, navigate to your Rocky Linux IP to verify that you can access the 
 <img width="1559" height="878" alt="image" src="https://github.com/user-attachments/assets/450aac25-0d7f-4fc7-b666-076008d86950" />
 
 ***
+# Creating an OpenSSL Certificate
+While still SSH'd into Rocky Linux, install and create an OpenSSL certificate.
+
+```
+sudo dnf install openssl -y
+cd /etc/ssl/certs
+sudo openssl req -new -newkey rsa:2048 -nodes -keyout key.key -out certificate_request_name.csr
+```
+
+<img width="1567" height="695" alt="image" src="https://github.com/user-attachments/assets/155fe7e8-8035-4c8c-97f4-4e88b35c539f" />
