@@ -1,5 +1,5 @@
 # Purpose
-TBA
+In this lab, I installed Active Directory Certificate Services on my Windows server and configured an Apache server on my Rocky Linux VM to utilize a certificate for accessing the latter server in a browser.
 ***
 # Installing Active Directory Certificate Services
 In Server Manager on your Windows Server, install the Certificate Services and Web Enrollment.
