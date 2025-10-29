@@ -20,9 +20,13 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 [Lab #4: DNS](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%234:-DNS) _[Unfinshed]_
 ***
 ### Topics of Interest
-[Troubleshooting](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Troubleshooting)
-
 [Answering Tickets](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Answering-Tickets)
+
+[Exploit 1: SSH Authentication](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Exploit-1:-SSH-Authentication) _[Unfinished]_
+
+[Exploit 2: Automation of System Updates](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Exploit-2:-Automation-of-System-Updates)
+
+[Troubleshooting](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Troubleshooting)
 ***
 ### Phase 3: Shadowing
 _TBA_
