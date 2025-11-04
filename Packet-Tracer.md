@@ -95,7 +95,7 @@ exit
 ```
 ***
 # Configuration of PCs
-TBA
+The last configurations that I made were on the PCs within each network. Referencing the 
 
 
 
