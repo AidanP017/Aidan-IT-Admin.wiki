@@ -63,7 +63,39 @@ end
 ```
 ***
 # Configuration of the Layer 2 Switches
+Next, I configured the layer 2 switches using the command line including VLANs, access ports, and trunk ports.
 
+## VLANs
+For each switch, I configured their respective VLANs.
+
+```
+en
+conf t
+vlan #
+exit
+```
+
+## Access Ports
+I configured the interfaces connecting to the PCs as access ports associated with their respective VLANs.
+
+```
+int fa0/#
+switchport mode access
+switchport access vlan #
+exit
+```
+
+## Trunk Ports
+Lastly, I configured the interfaces connecting to the layer 3 switch as trunk ports to acknowledge all VLANs.
+
+```
+int fa0/#
+switchport mode trunk
+exit
+```
+***
+# Configuration of PCs
+TBA
 
 
 
