@@ -25,9 +25,31 @@ The following equipment was added to the environment.
 * 11 x 2960 Switches
 * 19 x PCs
 
-The 3560-24PS switch acted as a layer 3 switch for connecting to all of the 2960 switches, which acted as layer 2 switches. The latter switches also contained one to two PCs that resided within their networks.
+The 3560-24PS switch acted as a layer 3 switch for connecting to all of the 2960 switches, which acted as layer 2 switches. The latter switches also contained one to two PCs that resided within their networks. Every device was connected to one another using copper straight-through cables. Below is a screenshot of the final network map.
+
+<img width="927" height="446" alt="image" src="https://github.com/user-attachments/assets/925f0c49-9e8e-41e6-a228-3a12d474cbce" />
+
 ***
-# 
+# Configuration of the Layer 3 Switch
+First, I configured the layer 3 switch using the command line including virtual local area networks (VLANs), IP routing, and trunk ports.
+
+## VLANs
+I configured VLANS 1-11 where **#** indicates the number associated with the network between 1 and 11.
+
+```
+en
+conf t
+vlan #
+exit
+interface vlan #
+ip address 192.168.#.1 255.255.255.0
+no shutdown
+exit
+```
+
+##
+
+
 
 1.	Add a layer 3 switch (3560-24PS).
 2.	Add 11 layer 2 switches (2960).
