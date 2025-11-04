@@ -95,45 +95,15 @@ exit
 ```
 ***
 # Configuration of PCs
-The last configurations that I made were on the PCs within each network. Referencing the 
+The last configurations that I made were on the PCs within each network. Referencing the [Assignments table](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Packet-Tracer#assignments), I configured each PC under **Desktop > IP Configuration**.
 
+IPv4 Address: 192.168.#.#
 
+Subnet Mask: 255.255.255.0
 
-1.	Add a layer 3 switch (3560-24PS).
-2.	Add 11 layer 2 switches (2960).
-3.	Add PCs for each layer 2 switch.
-4.	Connect the PCs to the layer 2 switches via copper straight-through cables.
-5.	Connect the layer 2 switches to the layer 3 switch via copper straight-through cables.
-6.	Configure VLANs 1-11 on the layer 3 switch.
-7.		en
-8.		conf t
-9.		vlan #
-10.		exit
-11.		interface vlan #
-12.		ip address 192.168.#.1 255.255.255.0
-13.		no shutdown
-14.		exit
-15.	Configure IP routing on the layer 3 switch.
-16.	Configure interfaces to layer 2 switches as trunk ports.
-17.		interface range fa0/1 - 11
-18.		switchport trunk encapsulation dot1q
-19.		switchport mode trunk
-20.		end
-21.	Configure each layer 2 switch.
-22.		en
-23.		conf t
-24.		vlan #
-25.		exit
-26.		int fa0/#
-27.		switchport mode access
-28.		switchport access vlan #
-29.		exit
-30.		int fa0/#
-31.		switchport mode trunk
-32.		exit
-33.	Add respective IP addresses, subnet masks, and default gateways to each PC.
-34.		Desktop > IP Configuration
-35.		IPv4 Address: 192.168.#.#
-36.		Subnet Mask: 255.255.255.0
-37.		Default Gateway: 192.168.#.1
-38.	Test connectivity by pinging between networks. Should work successfully.
+Default Gateway: 192.168.#.1
+***
+# Testing Connectivity
+Finally, if everything was configured correctly and all devices appear green, I should have been able to ping between networks. The screenshot below shows some pings that I tested.
+
+<img width="1005" height="465" alt="image" src="https://github.com/user-attachments/assets/db27a053-ef08-4027-bbf7-43bbbb1740a3" />
