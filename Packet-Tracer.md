@@ -47,7 +47,23 @@ no shutdown
 exit
 ```
 
-##
+## IP Routing
+I enabled IP routing for establishing connectivity.
+
+```ip routing```
+
+## Trunk Ports
+Lastly, I configured the interfaces connected to the layer 2 switches as trunk ports.
+
+```
+interface range fa0/1 - 11
+switchport trunk encapsulation dot1q
+switchport mode trunk
+end
+```
+***
+# Configuration of the Layer 2 Switches
+
 
 
 
