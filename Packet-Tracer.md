@@ -18,6 +18,16 @@ The following assignments were used for the networks.
 | Room 333 | 192.168.10.2    | 255.255.255.0 | 192.168.10.1    | 10   |
 | Room 335 | 192.168.11.2-3  | 255.255.255.0 | 192.168.11.1    | 11   |
 
+# Equipment
+The following equipment was added to the environment.
+
+* 1 x 3560-24PS Switch
+* 11 x 2960 Switches
+* 19 x PCs
+
+The 3560-24PS switch acted as a layer 3 switch for connecting to all of the 2960 switches, which acted as layer 2 switches. The latter switches also contained one to two PCs that resided within their networks.
+***
+# 
 
 1.	Add a layer 3 switch (3560-24PS).
 2.	Add 11 layer 2 switches (2960).
