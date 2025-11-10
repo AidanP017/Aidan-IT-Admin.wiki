@@ -20,6 +20,8 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 ### Topics of Interest
 [Answering Tickets](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Answering-Tickets)
 
+[Apache Web Server Creation](TBA)
+
 [Exploit 1: SSH Authentication](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Exploit-1:-SSH-Authentication) _[Unfinished]_
 
 [Exploit 2: Automation of System Updates](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Exploit-2:-Automation-of-System-Updates)
