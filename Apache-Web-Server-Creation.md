@@ -60,6 +60,10 @@ In the **/var/www/html** directory, I created a folder called **entries** that c
 ***
 ## packet_tracer.html
 ...
+
+https://www.w3schools.com/html/html_tables.asp
+https://www.w3schools.com/html/html_table_borders.asp
+https://www.w3schools.com/html/html_table_padding_spacing.asp
 ***
 ## tickets.html
 ...
