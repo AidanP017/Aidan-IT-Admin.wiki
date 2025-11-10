@@ -16,8 +16,6 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 [Lab #2: PowerShell](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%232:-PowerShell)
 
 [Lab #3: Certificate Authority](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%233:-Certificate-Authority)
-
-[Lab #4: DNS](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%234:-DNS) _[Unfinshed]_
 ***
 ### Topics of Interest
 [Answering Tickets](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Answering-Tickets)
