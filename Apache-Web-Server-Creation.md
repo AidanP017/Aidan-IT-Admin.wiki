@@ -53,7 +53,7 @@ This file reflected my wiki entry for [Exploiting Automation of System Updates](
 
 ***
 ## lab1.html
-...
+This file reflected my wiki entry for [Lab #1: Setting Up](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Lab-%231:-Setting-Up). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>``` and ```<h2>```, bullet lists with ```<ul>``` and ```<li>```, bold text with ```<b>```, paragraphs with ```<p>```, and code blocks with ```<pre><code>```.
 
 <img width="1255" height="705" alt="image" src="https://github.com/user-attachments/assets/e725df32-080d-4e23-89b9-e4d546d9e21c" />
 
