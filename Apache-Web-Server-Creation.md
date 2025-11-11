@@ -41,10 +41,16 @@ In the **/var/www/html** directory, I created a folder called **entries** that c
 
 ***
 ## apache.html
-...
+This file reflected the wiki entry for this assignment.
+TBA
 ***
 ## exploit.html
-...
+This file reflected my wiki entry for [Exploiting Automation of System Updates](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Exploiting-Automation-of-System-Updates). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>``` and ```<h2>```, bold text with ```<b>```, code blocks with ```<pre><code>```, paragraphs with ```<p>```, and numbered lists with ```<ol>``` and ```<li>```.
+
+<img width="1237" height="710" alt="image" src="https://github.com/user-attachments/assets/f3ab0cf1-35b8-43fc-82a1-4f5348afbe41" />
+
+<img width="1267" height="670" alt="image" src="https://github.com/user-attachments/assets/b5a924f9-6c00-4833-bba5-f3e9ad831246" />
+
 ***
 ## lab1.html
 ...
