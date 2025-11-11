@@ -41,8 +41,7 @@ In the **/var/www/html** directory, I created a folder called **entries** that c
 
 ***
 ## apache.html
-This file reflected the wiki entry for this assignment.
-TBA
+This file reflected the wiki entry for this assignment. This file will be fully elaborated on once other relevant entries have been added to and finalized for the web server.
 ***
 ## exploit.html
 This file reflected my wiki entry for [Exploiting Automation of System Updates](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Exploiting-Automation-of-System-Updates). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>``` and ```<h2>```, bold text with ```<b>```, code blocks with ```<pre><code>```, paragraphs with ```<p>```, and numbered lists with ```<ol>``` and ```<li>```.
@@ -91,9 +90,6 @@ This file reflected my wiki entry for [Packet Tracer](https://github.com/AidanP0
 
 <img width="1213" height="661" alt="image" src="https://github.com/user-attachments/assets/8ddc6600-ca28-47ed-a13e-99657fa92932" />
 
-https://www.w3schools.com/html/html_tables.asp
-https://www.w3schools.com/html/html_table_borders.asp
-https://www.w3schools.com/html/html_table_padding_spacing.asp
 ***
 ## tickets.html
 This file reflected my wiki entry for [Answering Tickets](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Answering-Tickets). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>```, paragraphs with ```<p>```, bold text with ```<b>```, and highlighting text with ```<span>``` and ```<span style>```.
@@ -109,3 +105,11 @@ This file reflected my wiki entry for [Troubleshooting](https://github.com/Aidan
 <img width="1255" height="354" alt="image" src="https://github.com/user-attachments/assets/302c7591-115d-4ebd-bba9-e7dc840421a0" />
 
 <img width="1264" height="250" alt="image" src="https://github.com/user-attachments/assets/f34ae370-1b08-41d5-b399-42e5384462a2" />
+
+***
+> Note: Shadowing, reflections, and other relevant entries will be added to the web server as the internship progresses.
+***
+# Helpful Resources
+1. https://www.w3schools.com/html/html_tables.asp
+2. https://www.w3schools.com/html/html_table_borders.asp
+3. https://www.w3schools.com/html/html_table_padding_spacing.asp
