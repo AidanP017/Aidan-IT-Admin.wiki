@@ -77,7 +77,7 @@ This file reflected my wiki entry for [Lab #3: Certificate Authority](https://gi
 
 ***
 ## ninjaone.html
-...
+This file reflected my wiki entry for [NinjaOne RRM](https://github.com/AidanP017/Aidan-IT-Admin/wiki/NinjaOne-RRM). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>``` and numbered lists with ```<ol>``` and ```<li>```. 
 
 <img width="1254" height="523" alt="image" src="https://github.com/user-attachments/assets/44cb6376-61fe-4fcf-a5af-0675694c2a65" />
 
