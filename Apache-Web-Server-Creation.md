@@ -85,7 +85,7 @@ This file reflected my wiki entry for [NinjaOne RRM](https://github.com/AidanP01
 
 ***
 ## packet_tracer.html
-...
+This file reflected my wiki entry for [Packet Tracer](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Packet-Tracer). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>``` and ```<h2>```; paragraphs with ```<p>```; table construction with ```<table>, <tr>, <th>```; bullet lists with ```<ul>``` and ```<li>```, and code blocks with ```<pre><code>```. Creating a table from HTML syntax was very insightful and useful for consolidating my network assignments.
 
 <img width="1250" height="712" alt="image" src="https://github.com/user-attachments/assets/b4ada756-7f08-4036-857a-f996e9ca2809" />
 
