@@ -54,18 +54,42 @@ This file reflected my wiki entry for [Exploiting Automation of System Updates](
 ***
 ## lab1.html
 ...
+
+<img width="1255" height="705" alt="image" src="https://github.com/user-attachments/assets/e725df32-080d-4e23-89b9-e4d546d9e21c" />
+
+<img width="1236" height="671" alt="image" src="https://github.com/user-attachments/assets/34b470bc-3852-4c02-8510-47e1b14ac140" />
+
 ***
 ## lab2.html
 ...
+
+<img width="1250" height="711" alt="image" src="https://github.com/user-attachments/assets/b1c5139d-dc32-4514-8042-2457c40a751e" />
+
+<img width="1245" height="664" alt="image" src="https://github.com/user-attachments/assets/b55dfa82-13c2-424e-a778-c7d9d197bf32" />
+
 ***
 ## lab3.html
 ...
+
+<img width="1252" height="706" alt="image" src="https://github.com/user-attachments/assets/7b9dbdee-5e3f-4b44-ac84-e449eb7ac606" />
+
+<img width="1254" height="655" alt="image" src="https://github.com/user-attachments/assets/04768d0a-54c5-4809-96d9-a1bd1002c8c4" />
+
 ***
 ## ninjaone.html
 ...
+
+<img width="1254" height="523" alt="image" src="https://github.com/user-attachments/assets/44cb6376-61fe-4fcf-a5af-0675694c2a65" />
+
+<img width="1260" height="295" alt="image" src="https://github.com/user-attachments/assets/724f7651-971c-4a48-87de-cb6c79f0cc65" />
+
 ***
 ## packet_tracer.html
 ...
+
+<img width="1250" height="712" alt="image" src="https://github.com/user-attachments/assets/b4ada756-7f08-4036-857a-f996e9ca2809" />
+
+<img width="1213" height="661" alt="image" src="https://github.com/user-attachments/assets/8ddc6600-ca28-47ed-a13e-99657fa92932" />
 
 https://www.w3schools.com/html/html_tables.asp
 https://www.w3schools.com/html/html_table_borders.asp
@@ -73,6 +97,15 @@ https://www.w3schools.com/html/html_table_padding_spacing.asp
 ***
 ## tickets.html
 ...
+
+<img width="1254" height="660" alt="image" src="https://github.com/user-attachments/assets/ff87fdd1-0a58-467f-ab55-90f0a3f8c67b" />
+
+<img width="1264" height="354" alt="image" src="https://github.com/user-attachments/assets/25888cdf-0c62-44ea-9d98-deb8bf51a39d" />
+
 ***
 ## troubleshooting.html
 ...
+
+<img width="1255" height="354" alt="image" src="https://github.com/user-attachments/assets/302c7591-115d-4ebd-bba9-e7dc840421a0" />
+
+<img width="1264" height="250" alt="image" src="https://github.com/user-attachments/assets/f34ae370-1b08-41d5-b399-42e5384462a2" />
