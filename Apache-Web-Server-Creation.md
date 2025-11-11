@@ -96,7 +96,7 @@ https://www.w3schools.com/html/html_table_borders.asp
 https://www.w3schools.com/html/html_table_padding_spacing.asp
 ***
 ## tickets.html
-...
+This file reflected my wiki entry for [Answering Tickets](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Answering-Tickets). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>```, paragraphs with ```<p>```, bold text with ```<b>```, and highlighting text with ```<span>``` and ```<span style>```.
 
 <img width="1254" height="660" alt="image" src="https://github.com/user-attachments/assets/ff87fdd1-0a58-467f-ab55-90f0a3f8c67b" />
 
@@ -104,7 +104,7 @@ https://www.w3schools.com/html/html_table_padding_spacing.asp
 
 ***
 ## troubleshooting.html
-...
+This file reflected my wiki entry for [Troubleshooting](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Troubleshooting). The only unique prefix that I used to convert my GitHub text to HTML text were headers with ```<h1>```.
 
 <img width="1255" height="354" alt="image" src="https://github.com/user-attachments/assets/302c7591-115d-4ebd-bba9-e7dc840421a0" />
 
