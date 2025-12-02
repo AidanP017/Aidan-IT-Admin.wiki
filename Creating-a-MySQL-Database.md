@@ -99,6 +99,6 @@ While not all of the content in my table, the screenshot below shows how I used 
 
 <img width="1167" height="100" alt="image" src="https://github.com/user-attachments/assets/f053ec2e-f6ae-497f-9d07-9a2f8e9a13f2" />
 
-After inserting these values into the table, its contents can be viewed by selecting the table with the command ```select * from buildings```. My final table is presented below.
+After inserting these values into the table, its contents can be viewed by selecting the table with the command ```select * from buildings;```. My final table is presented below.
 
 <img width="1161" height="932" alt="image" src="https://github.com/user-attachments/assets/e8385d9b-fec6-4cf4-a85f-95aacabff7ee" />
