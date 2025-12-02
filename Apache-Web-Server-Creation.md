@@ -94,6 +94,7 @@ This file reflected my wiki entry for [Packet Tracer](https://github.com/AidanP0
 
 <img width="1573" height="882" alt="image" src="https://github.com/user-attachments/assets/bda1cd83-1b4e-458a-b335-09a0311152e4" />
 
+<img width="1570" height="887" alt="image" src="https://github.com/user-attachments/assets/01b35427-5f81-4787-aab8-149ef9b94964" />
 
 
 ## tickets.html
