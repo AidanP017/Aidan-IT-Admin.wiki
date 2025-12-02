@@ -76,7 +76,7 @@ This file reflected my wiki entry for [Lab #3: Certificate Authority](https://gi
 
 ***
 ## mysql.html
-This file reflected my wiki entry for [Creating a MySQL Database](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Creating-a-MySQL-Database). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>```, ```<h2>```, and ```<h3>```; bold text with ```<b>```; code blocks with ```<pre>``` and ```<code>```; and bullet lists with ```<ul>``` and ```<li>``.
+This file reflected my wiki entry for [Creating a MySQL Database](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Creating-a-MySQL-Database). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>```, ```<h2>```, and ```<h3>```; bold text with ```<b>```; code blocks with ```<pre>``` and ```<code>```; and bullet lists with ```<ul>``` and ```<li>```.
 
 <img width="1573" height="882" alt="image" src="https://github.com/user-attachments/assets/bda1cd83-1b4e-458a-b335-09a0311152e4" />
 
