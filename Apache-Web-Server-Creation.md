@@ -75,6 +75,14 @@ This file reflected my wiki entry for [Lab #3: Certificate Authority](https://gi
 <img width="1254" height="655" alt="image" src="https://github.com/user-attachments/assets/04768d0a-54c5-4809-96d9-a1bd1002c8c4" />
 
 ***
+## mysql.html
+This file reflected my wiki entry for [Creating a MySQL Database](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Creating-a-MySQL-Database). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>```, ```<h2>```, and ```<h3>```; bold text with ```<b>```; code blocks with ```<pre>``` and ```<code>```; and bullet lists with ```<ul>``` and ```<li>``.
+
+<img width="1573" height="882" alt="image" src="https://github.com/user-attachments/assets/bda1cd83-1b4e-458a-b335-09a0311152e4" />
+
+<img width="1588" height="838" alt="image" src="https://github.com/user-attachments/assets/e6b86717-9076-4a60-932f-de9209b505b1" />
+
+***
 ## ninjaone.html
 This file reflected my wiki entry for [NinjaOne RRM](https://github.com/AidanP017/Aidan-IT-Admin/wiki/NinjaOne-RRM). The unique prefixes that I used to convert my GitHub text to HTML text were headers with ```<h1>``` and numbered lists with ```<ol>``` and ```<li>```. 
 
