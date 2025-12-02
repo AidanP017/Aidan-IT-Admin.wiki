@@ -86,3 +86,5 @@ For a database, a table can be created to categorize information. Here, I create
 
 * **TEXT**: The data type of the column that stores character strings.
 
+> Note: Although it is not recommended to remove the Identifier, I removed it in this case since the database I am creating is merely to test capabilities. To remove the Id and change the primary key to be the name of the building, I ran the commands ```ALTER TABLE buildings DROP COLUMN id;``` and ```ALTER TABLE buildings ADD PRIMARY KEY (name);```.
+
