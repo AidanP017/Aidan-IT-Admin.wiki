@@ -59,7 +59,7 @@ The new database should now be visible after creation.
 <img width="424" height="329" alt="image" src="https://github.com/user-attachments/assets/cc8351c7-61fa-4821-8f38-42faf17a4fe3" />
 
 ### Creating a Table
-For a database, a table can be created to categorize information. Here, I created a table called "buildings" with the following elements.
+For a database, a table can be created to categorize information. Here, I created a table called "buildings" with the following columns.
 
 <img width="417" height="205" alt="image" src="https://github.com/user-attachments/assets/8fc9a5af-4056-412c-a29a-073927df68b8" />
 
@@ -88,3 +88,17 @@ For a database, a table can be created to categorize information. Here, I create
 
 > Note: Although it is not recommended to remove the Identifier, I removed it in this case since the database I am creating is merely to test capabilities. To remove the Id and change the primary key to be the name of the building, I ran the commands ```ALTER TABLE buildings DROP COLUMN id;``` and ```ALTER TABLE buildings ADD PRIMARY KEY (name);```.
 
+> Note: You can also alter column names by running the command ```ALTER TABLE table_name RENAME COLUMN old_column_name TO new_column_name;```. I did this since my columns were not capitalized when initially created.
+
+### Editing the Table
+To edit the **buildings** table, I inserted the **Name**, **Type**, **Capacity**, and **Accessibility** columns into it.
+
+Using the **VALUES** indicator, I inserted information about Champlain housing that matches the four columns.
+
+While not all of the content in my table, the screenshot below shows how I used the command to insert these values into the respective columns.
+
+<img width="1167" height="100" alt="image" src="https://github.com/user-attachments/assets/f053ec2e-f6ae-497f-9d07-9a2f8e9a13f2" />
+
+After inserting these values into the table, its contents can be viewed by selecting the table with the command ```select * from buildings```. My final table is presented below.
+
+<img width="1161" height="932" alt="image" src="https://github.com/user-attachments/assets/e8385d9b-fec6-4cf4-a85f-95aacabff7ee" />
