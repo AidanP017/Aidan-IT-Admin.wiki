@@ -35,3 +35,22 @@ After installing MySQL, copy its **bin** folder path and add it to the "System v
 
 ***
 # Running MySQL
+As an administrator, open a command prompt and verify that MySQL has been successfully installed on the system.
+
+<img width="688" height="170" alt="image" src="https://github.com/user-attachments/assets/908a0d3f-1498-4903-8e3a-f39750c95cc8" />
+
+Open a MySQL session as the root user using the command ```mysql -u root -p```. You will be prompted to enter your root password.
+
+<img width="773" height="442" alt="image" src="https://github.com/user-attachments/assets/9148bafa-c78d-4b94-8a78-04bf633f4b8d" />
+
+Using the ```show databases``` command, you can view the databases that currently exist within the server.
+
+<img width="433" height="215" alt="image" src="https://github.com/user-attachments/assets/c6a1adae-f832-4d3e-9dde-c198a4e0d2c2" />
+
+## Creating a Database
+For the purposes of this assignment, I created a database named "champlain_housing" that acts as an index for housing options available to Champlain students.
+
+```create database Champlain_Housing;```
+
+> Note: Semicolons are important characters for working with MySQL since they function as deliminators and terminators of statements. In other words, they indicate to the MySQL client program that a single statement has ended and is ready to be processed by the server.
+
