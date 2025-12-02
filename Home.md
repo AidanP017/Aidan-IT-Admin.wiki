@@ -22,6 +22,8 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 
 [Apache Web Server Creation](TBA)
 
+[Creating a MySQL Database](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Creating-a-MySQL-Database)
+
 [Exploiting Automation of System Updates](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Exploit-2:-Automation-of-System-Updates)
 
 [Packet Tracer](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Packet-Tracer)
@@ -29,7 +31,7 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 [Troubleshooting](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Troubleshooting)
 ***
 ### Phase 3: Shadowing
-_TBA_
+[Shadowing Sessions](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Shadowing-Sessions)
 ***
 ### Phase 4: Reflection
 _TBA_
