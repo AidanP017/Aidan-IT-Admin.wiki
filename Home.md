@@ -20,7 +20,7 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 ### Topics of Interest
 [Answering Tickets](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Answering-Tickets)
 
-[Apache Web Server Creation](TBA)
+[Apache Web Server Creation](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Apache-Web-Server-Creation)
 
 [Creating a MySQL Database](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Creating-a-MySQL-Database)
 
@@ -32,6 +32,3 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 ***
 ### Phase 3: Shadowing
 [Shadowing Sessions](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Shadowing-Sessions)
-***
-### Phase 4: Reflection
-_TBA_
