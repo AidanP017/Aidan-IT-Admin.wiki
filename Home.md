@@ -24,7 +24,7 @@ This wiki covers my work as an IT Admin intern at the Leahy Center at Champlain 
 
 [Creating a MySQL Database](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Creating-a-MySQL-Database)
 
-[Exploiting Automation of System Updates](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Exploit-2:-Automation-of-System-Updates)
+[Exploiting Automation of System Updates](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Exploiting-Automation-of-System-Updates)
 
 [Packet Tracer](https://github.com/AidanP017/Aidan-IT-Admin/wiki/Packet-Tracer)
 
